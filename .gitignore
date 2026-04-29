@@ -1,0 +1,12 @@
+# Databases
+data/cache.db
+*.sqlite3
+*.db
+
+# Machine Learning Models
+models/*.pkl
+*.pkl
+
+# Python Cache
+__pycache__/
+*.pyc
